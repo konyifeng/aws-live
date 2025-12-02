@@ -1,0 +1,6 @@
+customhost = "employee.cytbsrdse5gx.us-east-1.rds.amazonaws.com"
+customuser = "aws_user"
+custompass = "password"
+customdb = "employee"
+custombucket = "konyifeng-s3-bucket"
+customregion = "us-east-1"
